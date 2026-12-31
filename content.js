@@ -108,7 +108,7 @@ window.CONTENT = {
     ],
     languages: [
       { title: "Русский", level: "родной" },
-      { title: "Английский", level: "ограниченный рабочий" },
+      { title: "Английский", level: "рабочий" },
       { title: "Испанский", level: "базовый" },
     ],
     footer: "Григорий Кручинин",
@@ -221,7 +221,7 @@ window.CONTENT = {
     ],
     languages: [
       { title: "Russian", level: "Native" },
-      { title: "English", level: "Limited working proficiency" },
+      { title: "English", level: "Working proficiency" },
       { title: "Spanish", level: "Elementary" },
     ],
     footer: "Grigorii Kruchinin",

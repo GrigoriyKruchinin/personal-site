@@ -124,7 +124,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .hero-role { font-size: 1.05rem; margin: 0; font-weight: 500; }
 .hero-location { margin: 6px 0 0; color: var(--muted); font-size: 0.95rem; }
 
-.downloads { display: flex; justify-content: center; align-items: center; gap: 10px; flex-wrap: wrap; margin: 18px 0 16px; }
+.downloads { display: flex; flex-direction: column; align-items: center; gap: 8px; margin: 18px 0 16px; }
+.downloads-buttons { display: flex; justify-content: center; gap: 10px; }
+.downloads-buttons .btn { min-width: 118px; justify-content: center; }
 .downloads-label { color: var(--muted); font-size: 0.95rem; }
 .btn {
   display: inline-flex; align-items: center; gap: 8px;
