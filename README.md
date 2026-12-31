@@ -13,4 +13,4 @@ rm -f *.aux *.log *.out
 ```
 
 Нужны пакеты TeX Live: latex-extra, fonts-extra (fontawesome5), lang-cyrillic, cm-super.
-При изменении опыта или навыков обновляйте и `content.js`, и оба `.tex`.
+Правила поддержки (одна правка — сайт и оба PDF сразу, PDF строго на 1 страницу) — в `CLAUDE.md`.

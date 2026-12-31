@@ -53,7 +53,6 @@ window.CONTENT = {
           "Сделал краулинг устойчивым на масштабе: управление rate limits, обработка антибот-защиты и капч, мониторинг сбоев.",
           "Отвечаю за проект end-to-end: собираю требования и согласую модель данных с менеджером, тимлидом, BI-аналитиком и дата-инженером.",
         ],
-        stack: "Python · SQL · ETL",
       },
       {
         company: "LLCBOOSTER GROUP",
@@ -104,7 +103,7 @@ window.CONTENT = {
       { title: "Конференция «Back to Back»", org: "Яндекс", year: "2026" },
     ],
     education: [
-      { title: "Нижегородский государственный архитектурно-строительный университет (ННГАСУ)", org: "Высшее образование, бакалавр", years: "2011 – 2015" },
+      { title: "Нижегородский государственный архитектурно-строительный университет (ННГАСУ)", org: "Высшее образование, бакалавр, строительство", years: "2011 – 2015" },
       { title: "Хекслет", org: "Профессия «Python-разработчик»", years: "2021 – 2022" },
     ],
     languages: [
@@ -167,7 +166,6 @@ window.CONTENT = {
           "Made crawling reliable at scale: rate-limit management, anti-bot and captcha handling, failure monitoring.",
           "Responsible for the project end to end: gather requirements and agree the data model with the manager, team lead, BI analyst and data engineer.",
         ],
-        stack: "Python · SQL · ETL",
       },
       {
         company: "LLCBOOSTER GROUP",
@@ -218,7 +216,7 @@ window.CONTENT = {
       { title: "“Back to Back” conference", org: "Yandex", year: "2026" },
     ],
     education: [
-      { title: "Nizhny Novgorod State University of Architecture and Civil Engineering (NNGASU)", org: "Bachelor's degree", years: "2011 – 2015" },
+      { title: "Nizhny Novgorod State University of Architecture and Civil Engineering (NNGASU)", org: "Bachelor's degree, Civil Engineering", years: "2011 – 2015" },
       { title: "Hexlet", org: "Python Developer program", years: "2021 – 2022" },
     ],
     languages: [
