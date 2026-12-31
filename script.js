@@ -61,6 +61,10 @@
         ])
       )
     );
+    document.getElementById("qualityLine").replaceChildren(
+      el("strong", { text: `${t.quality.title}: ` }),
+      document.createTextNode(t.quality.items)
+    );
 
     // Experience
     document.getElementById("expBody").replaceChildren(

@@ -164,7 +164,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 #aboutBody p:last-child { margin-bottom: 0; }
 
 /* Skills */
-.skill-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.skill-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.quality-line { margin: 12px 0 0; padding: 10px 14px; border-radius: 10px; background: var(--surface-2); font-size: 0.93rem; }
+.quality-line strong { color: var(--accent); }
 .skill-block { background: var(--surface-2); border-radius: 10px; padding: 14px; }
 .skill-badge { margin: 0 0 8px; font-size: 0.95rem; color: var(--accent); }
 .skill-block ul { margin: 0; padding-left: 18px; font-size: 0.92rem; }
@@ -207,7 +209,6 @@ footer { text-align: center; padding: 8px 16px 28px; color: var(--muted); font-s
 
 /* ===== Responsive ===== */
 @media (max-width: 768px) {
-  .skill-grid { grid-template-columns: repeat(2, 1fr); }
   .project-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 520px) {

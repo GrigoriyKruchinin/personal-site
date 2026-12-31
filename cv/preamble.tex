@@ -35,4 +35,9 @@
     \textit{\small #3} & \textit{\small #4} \\
   \end{tabular*}\vspace{-3pt}}
 \newenvironment{bullets}{\begin{itemize}[leftmargin=0.15in,itemsep=1pt,parsep=0pt,topsep=2pt,label={\tiny$\bullet$}]\small}{\end{itemize}\vspace{-2pt}}
+\newcommand{\edu}[3]{% school, degree, years
+  \noindent\begin{tabularx}{\textwidth}{@{}X@{\hspace{10pt}}r@{}}
+    \small\textbf{#1}\ --- \textit{#2} & \textbf{\small #3} \\
+  \end{tabularx}\par\vspace{1pt}}
+\titlespacing*{\section}{0pt}{10pt}{7pt}
 \newcommand{\stack}[1]{\vspace{-1pt}{\small\color{accent}\textit{#1}}\par\vspace{2pt}}

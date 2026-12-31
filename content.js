@@ -34,13 +34,12 @@ window.CONTENT = {
       "Постоянно учусь: курсы, конференции и собственные продукты, один из которых приносит доход.",
     ],
     skills: [
-      { title: "Backend", items: ["Python (asyncio)", "FastAPI", "Django / DRF", "SQLAlchemy, Alembic", "REST API, JWT, OAuth 2.0"] },
-      { title: "Data & ETL", items: ["PostgreSQL, SQL (оконные функции)", "Redis", "ETL-пайплайны", "Краулинг: Playwright, Selenium", "Rate limiting, антибот-защита", "Power BI как витрина данных"] },
-      { title: "AI & Agentic Development", items: ["Claude Code, мультиагентные пайплайны", "MCP, плагины, автоматизация", "LLM API: Claude, OpenAI, Gemini, YandexGPT", "RAG, prompt engineering"] },
-      { title: "Infrastructure", items: ["Docker, Docker Compose", "Kubernetes", "CI/CD: GitHub Actions", "AWS (S3), Azure"] },
-      { title: "Async & Messaging", items: ["Celery", "RabbitMQ", "Kafka"] },
-      { title: "Quality", items: ["pytest: unit и интеграционные тесты", "mypy (strict), Ruff", "Code review, архитектурные решения"] },
+      { title: "Backend", items: ["Python, asyncio", "FastAPI", "Django / DRF", "SQLAlchemy", "Pydantic"] },
+      { title: "Data Engineering", items: ["PostgreSQL, Snowflake, Redis", "ETL, Airflow", "Краулинг: Playwright, Selenium", "Power BI"] },
+      { title: "AI & Agentic Development", items: ["Claude Code", "Мультиагентные пайплайны", "MCP", "RAG, prompt engineering"] },
+      { title: "Infrastructure", items: ["Docker, Kubernetes", "GitHub Actions (CI/CD)", "AWS, Azure", "Celery, RabbitMQ, Kafka"] },
     ],
+    quality: { title: "Quality", items: "pytest · mypy · Ruff · code review" },
     experience: [
       {
         company: "BGaming",
@@ -149,13 +148,12 @@ window.CONTENT = {
       "I keep learning through courses, conferences and my own products, one of which earns revenue.",
     ],
     skills: [
-      { title: "Backend", items: ["Python (asyncio)", "FastAPI", "Django / DRF", "SQLAlchemy, Alembic", "REST APIs, JWT, OAuth 2.0"] },
-      { title: "Data & ETL", items: ["PostgreSQL, SQL (window functions)", "Redis", "ETL pipelines", "Crawling: Playwright, Selenium", "Rate limiting, anti-bot handling", "Power BI as the reporting layer"] },
-      { title: "AI & Agentic Development", items: ["Claude Code, multi-agent workflows", "MCP, plugins, automation", "LLM APIs: Claude, OpenAI, Gemini, YandexGPT", "RAG, prompt engineering"] },
-      { title: "Infrastructure", items: ["Docker, Docker Compose", "Kubernetes", "CI/CD: GitHub Actions", "AWS (S3), Azure"] },
-      { title: "Async & Messaging", items: ["Celery", "RabbitMQ", "Kafka"] },
-      { title: "Quality", items: ["pytest: unit and integration tests", "mypy (strict), Ruff", "Code review, architecture decisions"] },
+      { title: "Backend", items: ["Python, asyncio", "FastAPI", "Django / DRF", "SQLAlchemy", "Pydantic"] },
+      { title: "Data Engineering", items: ["PostgreSQL, Snowflake, Redis", "ETL, Airflow", "Crawling: Playwright, Selenium", "Power BI"] },
+      { title: "AI & Agentic Development", items: ["Claude Code", "Multi-agent workflows", "MCP", "RAG, prompt engineering"] },
+      { title: "Infrastructure", items: ["Docker, Kubernetes", "GitHub Actions (CI/CD)", "AWS, Azure", "Celery, RabbitMQ, Kafka"] },
     ],
+    quality: { title: "Quality", items: "pytest · mypy · Ruff · code review" },
     experience: [
       {
         company: "BGaming",
