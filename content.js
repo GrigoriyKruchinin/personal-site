@@ -35,7 +35,7 @@ window.CONTENT = {
     ],
     skills: [
       { title: "Backend", items: ["Python, asyncio", "FastAPI", "Django / DRF", "SQLAlchemy", "Pydantic"] },
-      { title: "Data Engineering", items: ["PostgreSQL, Snowflake, Redis", "ETL, Airflow", "Краулинг: Playwright, Selenium", "Power BI"] },
+      { title: "Data Engineering", items: ["PostgreSQL, Snowflake, Redis", "ETL, Airflow", "Краулинг: Playwright, Selenium"] },
       { title: "AI & Agentic Development", items: ["Claude Code", "Мультиагентные пайплайны", "MCP", "RAG, prompt engineering"] },
       { title: "Infrastructure", items: ["Docker, Kubernetes", "GitHub Actions (CI/CD)", "AWS, Azure", "Celery, RabbitMQ, Kafka"] },
     ],
@@ -48,12 +48,12 @@ window.CONTENT = {
         period: ["2025-10", null],
         summary: "Международный разработчик iGaming-продуктов.",
         bullets: [
-          "Owner проекта по сбору данных с 200+ партнёрских сайтов: спроектировал и развиваю его; более 20 млн строк в день, полный ETL-цикл от краулинга до витрин в Power BI.",
-          "Автоматизировал контроль исполнения промо-договорённостей с партнёрами: бизнес быстро видит в отчётах, соблюдает ли партнёр условия размещения, без ручных проверок.",
+          "Owner проекта по сбору данных с 200+ партнёрских сайтов: спроектировал и развиваю его; более 20 млн строк в день, ETL-пайплайн от краулинга до загрузки в хранилище, на этих данных BI-инженер строит отчёты в Power BI.",
+          "Мои данные лежат в основе контроля промо-договорённостей с партнёрами: бизнес быстро видит в отчётах, соблюдает ли партнёр условия размещения, без ручных проверок.",
           "Сделал краулинг устойчивым на масштабе: управление rate limits, обработка антибот-защиты и капч, мониторинг сбоев.",
           "Отвечаю за проект end-to-end: собираю требования и согласую модель данных с менеджером, тимлидом, BI-аналитиком и дата-инженером.",
         ],
-        stack: "Python · SQL · ETL · Power BI",
+        stack: "Python · SQL · ETL",
       },
       {
         company: "LLCBOOSTER GROUP",
@@ -93,7 +93,7 @@ window.CONTENT = {
     ],
     projects: [
       { name: "Relocant Hub", text: "Сервис для релокантов, который я развиваю как небольшой бизнес: помогает людям и приносит небольшой доход.", url: null },
-      { name: "Ashen Crowns", text: "Пиксельная пошаговая стратегия с RPG-элементами в духе «Героев меча и магии».", url: null },
+      { name: "Ashen Crowns", text: "Пошаговая стратегия с RPG-элементами в духе «Героев меча и магии».", url: null },
       { name: "Nexus Spread Scanner", text: "Сканер спредов на нескольких криптобиржах: считает чистый спред с учётом комиссий, проскальзывания и стоимости перевода и присылает алерты в Telegram.", url: "https://github.com/GrigoriyKruchinin/NexusSpreadBot" },
       { name: "Strata", text: "Исследование факторных стратегий на крипто-фьючерсах: честные данные без survivorship bias, учёт всех издержек, walk-forward проверка.", url: "https://github.com/GrigoriyKruchinin/strata-crypto-factors" },
       { name: "Aegis Liquidations", text: "Аналитика ликвидаций на кредитных протоколах Aave и Compound в сетях Base, Arbitrum и Optimism в реальном времени.", url: "https://github.com/GrigoriyKruchinin/aegis-liquidation-bot" },
@@ -104,7 +104,7 @@ window.CONTENT = {
       { title: "Конференция «Back to Back»", org: "Яндекс", year: "2026" },
     ],
     education: [
-      { title: "Нижегородский государственный архитектурно-строительный университет (ННГАСУ)", org: "Высшее образование, бакалавр, строительство", years: "2011 – 2015" },
+      { title: "Нижегородский государственный архитектурно-строительный университет (ННГАСУ)", org: "Высшее образование, бакалавр", years: "2011 – 2015" },
       { title: "Хекслет", org: "Профессия «Python-разработчик»", years: "2021 – 2022" },
     ],
     languages: [
@@ -149,7 +149,7 @@ window.CONTENT = {
     ],
     skills: [
       { title: "Backend", items: ["Python, asyncio", "FastAPI", "Django / DRF", "SQLAlchemy", "Pydantic"] },
-      { title: "Data Engineering", items: ["PostgreSQL, Snowflake, Redis", "ETL, Airflow", "Crawling: Playwright, Selenium", "Power BI"] },
+      { title: "Data Engineering", items: ["PostgreSQL, Snowflake, Redis", "ETL, Airflow", "Crawling: Playwright, Selenium"] },
       { title: "AI & Agentic Development", items: ["Claude Code", "Multi-agent workflows", "MCP", "RAG, prompt engineering"] },
       { title: "Infrastructure", items: ["Docker, Kubernetes", "GitHub Actions (CI/CD)", "AWS, Azure", "Celery, RabbitMQ, Kafka"] },
     ],
@@ -162,12 +162,12 @@ window.CONTENT = {
         period: ["2025-10", null],
         summary: "International iGaming content provider.",
         bullets: [
-          "Owner of a data collection project covering 200+ partner websites: designed and develop it; 20M+ rows a day, the full ETL cycle from crawling to Power BI datasets.",
-          "Automated compliance checks of promotional agreements with partners: the business sees in reports whether a partner keeps its placement terms, with no manual checks.",
+          "Owner of a data collection project covering 200+ partner websites: designed and develop it; 20M+ rows a day, an ETL pipeline from crawling to loading into storage; a BI engineer builds Power BI reports on this data.",
+          "My data powers compliance checks of promotional agreements with partners: the business sees in reports whether a partner keeps its placement terms, with no manual checks.",
           "Made crawling reliable at scale: rate-limit management, anti-bot and captcha handling, failure monitoring.",
           "Responsible for the project end to end: gather requirements and agree the data model with the manager, team lead, BI analyst and data engineer.",
         ],
-        stack: "Python · SQL · ETL · Power BI",
+        stack: "Python · SQL · ETL",
       },
       {
         company: "LLCBOOSTER GROUP",
@@ -207,7 +207,7 @@ window.CONTENT = {
     ],
     projects: [
       { name: "Relocant Hub", text: "A service for people relocating abroad that I run as a small business: it helps people and earns a modest income.", url: null },
-      { name: "Ashen Crowns", text: "A pixel-art turn-based strategy game with RPG elements, inspired by Heroes of Might and Magic.", url: null },
+      { name: "Ashen Crowns", text: "A turn-based strategy game with RPG elements, inspired by Heroes of Might and Magic.", url: null },
       { name: "Nexus Spread Scanner", text: "Spread scanner across several crypto exchanges: computes the net spread after fees, slippage and transfer cost and sends alerts to Telegram.", url: "https://github.com/GrigoriyKruchinin/NexusSpreadBot" },
       { name: "Strata", text: "Factor strategy research on crypto perpetual futures: survivorship-free data, every cost accounted for, walk-forward validation.", url: "https://github.com/GrigoriyKruchinin/strata-crypto-factors" },
       { name: "Aegis Liquidations", text: "Real-time liquidation analytics for the Aave and Compound lending protocols on Base, Arbitrum and Optimism.", url: "https://github.com/GrigoriyKruchinin/aegis-liquidation-bot" },
@@ -218,7 +218,7 @@ window.CONTENT = {
       { title: "“Back to Back” conference", org: "Yandex", year: "2026" },
     ],
     education: [
-      { title: "Nizhny Novgorod State University of Architecture and Civil Engineering (NNGASU)", org: "Bachelor's degree, Civil Engineering", years: "2011 – 2015" },
+      { title: "Nizhny Novgorod State University of Architecture and Civil Engineering (NNGASU)", org: "Bachelor's degree", years: "2011 – 2015" },
       { title: "Hexlet", org: "Python Developer program", years: "2021 – 2022" },
     ],
     languages: [
