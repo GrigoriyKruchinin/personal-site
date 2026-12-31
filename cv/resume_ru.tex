@@ -1,0 +1,81 @@
+\documentclass[a4paper,10pt]{article}
+\input{preamble}
+\usepackage[english,russian]{babel}
+\hypersetup{pdftitle={Григорий Кручинин — Senior Python Engineer},pdfauthor={Grigorii Kruchinin}}
+
+\begin{document}
+
+\begin{center}
+  {\Huge\scshape Григорий Кручинин}\\[3pt]
+  {\large Senior Python Engineer \textbullet{} Tech Lead \textbullet{} AI \& Agentic Development}\\[2pt]
+  \small Remote, по всему миру\\[3pt]
+  \footnotesize \faTelegram\ \href{https://t.me/kga_93}{@kga\_93} \quad
+  \faEnvelope\ \href{mailto:gkruchinin75@gmail.com}{gkruchinin75@gmail.com} \quad
+  \faLinkedin\ \href{https://www.linkedin.com/in/grigoriy-kruchinin/}{linkedin.com/in/grigoriy-kruchinin} \quad
+  \faGithub\ \href{https://github.com/GrigoriyKruchinin}{github.com/GrigoriyKruchinin} \quad
+  \faGlobe\ \href{https://grigoriykruchinin.github.io/personal-site/}{сайт-резюме}
+\end{center}
+\vspace{-8pt}
+
+\section{Обо мне}
+\small
+Senior Python-инженер и техлид с 5 годами коммерческой разработки. Проектирую и довожу до продакшена backend-сервисы, интеграции и системы сбора данных: сейчас в одиночку веду платформу, которая ежедневно собирает более 20 млн строк с 200+ сайтов. Работаю в связке с AI: агентная разработка в Claude Code, настройка фермы агентов, MCP и автоматизация рутины. Постоянно учусь: курсы, конференции и собственные продукты, один из которых приносит доход.
+\normalsize
+
+\section{Навыки}
+\small
+\begin{tabularx}{\textwidth}{@{}l@{\hspace{8pt}}X@{}}
+\textbf{Backend} & Python (asyncio), FastAPI, Django / DRF, SQLAlchemy, Alembic, REST API, JWT, OAuth 2.0 \\
+\textbf{Data \& ETL} & PostgreSQL, SQL (оконные функции), Redis, ETL-пайплайны, краулинг (Playwright, Selenium), rate limiting и антибот-защита, Power BI \\
+\textbf{AI \& Agents} & Claude Code, мультиагентные пайплайны, MCP, плагины; LLM API: Claude, OpenAI, Gemini, YandexGPT; RAG, prompt engineering \\
+\textbf{Infrastructure} & Docker, Docker Compose, Kubernetes, GitHub Actions (CI/CD), AWS (S3), Azure \\
+\textbf{Async \& Quality} & Celery, RabbitMQ, Kafka; pytest, mypy (strict), Ruff, code review \\
+\end{tabularx}
+\normalsize
+
+\section{Опыт работы}
+
+\job{\href{https://bgaming.com}{BGaming}}{окт. 2025 -- н.в.}{Python Engineer, Data \& Analytics \textbullet{} Remote}{Разработчик iGaming-продуктов, отдел аналитики из 18 человек}
+\begin{bullets}
+  \item Спроектировал и в одиночку веду платформу сбора данных с \textbf{200+} партнёрских сайтов: \textbf{20+ млн строк в день}, полный ETL-цикл от краулинга до витрин в Power BI.
+  \item Автоматизировал контроль исполнения промо-договорённостей с партнёрами: бизнес быстро видит в отчётах, соблюдает ли партнёр условия размещения, без ручных проверок.
+  \item Сделал краулинг устойчивым на масштабе: управление rate limits, обработка антибот-защиты и капч, мониторинг сбоев.
+  \item Владею проектом end-to-end: собираю требования и согласую модель данных с менеджером, тимлидом, BI-аналитиком и дата-инженером.
+\end{bullets}
+\stack{Python \textbullet{} SQL \textbullet{} ETL \textbullet{} Power BI}
+
+\job{LLCBOOSTER GROUP}{нояб. 2024 -- окт. 2025}{Python Developer \textbullet{} Remote}{Регистрация и сопровождение бизнеса в США}
+\begin{bullets}
+  \item Построил омниканальный helpdesk: Email, WhatsApp и Telegram в одной очереди, автоперевод и ответ в исходный канал. Скорость обработки \textbf{+60\%}, время ответа \textbf{в 2,5 раза меньше}.
+  \item Повысил стабильность модулей сбора данных: устойчивость к антибот-защите (hCaptcha, reCAPTCHA, Cloudflare), меньше сбоев.
+  \item Разработал модуль автозаполнения PDF-форм разных форматов; настроил Telegram-алерты об ошибках для быстрой реакции на инциденты.
+\end{bullets}
+
+\job{OnlyFace}{нояб. 2022 -- окт. 2024}{Python Tech Lead \textbullet{} Remote}{Социальная платформа с заменой лиц в реальном времени}
+\begin{bullets}
+  \item Как техлид отвечал за backend продукта и ключевые интеграции.
+  \item Запустил монетизацию на Stripe (подписки и разовые платежи) и KYC-верификацию через SumSub.
+  \item Реализовал вход через Google, X (Twitter) и Telegram: проще регистрация, больше новых пользователей.
+\end{bullets}
+
+\job{Вангер}{нояб. 2021 -- нояб. 2022}{Python Developer \textbullet{} Remote}{Студия разработки сайтов и приложений}
+\begin{bullets}
+  \item LLM-ассистент в Telegram на YandexGPT, отвечающий по данным сайта клиента (RAG-подход).
+  \item Мультисетевой криптокошелёк и система транзакций для игровой платформы; автобронирование звонков с инвесторами через Calendly и Google Calendar API.
+\end{bullets}
+
+\section{Пет-проекты}
+\begin{bullets}
+  \item \textbf{Relocant Hub} --- сервис для релокантов, который развиваю как небольшой бизнес с доходом. Python, PostgreSQL, Redis, Docker.
+  \item \textbf{\href{https://github.com/GrigoriyKruchinin/NexusSpreadBot}{Nexus Spread Scanner}} --- асинхронный сканер спредов на криптобиржах: чистый спред с учётом комиссий, проскальзывания и стоимости перевода, алерты в Telegram.
+  \item \textbf{\href{https://github.com/GrigoriyKruchinin/strata-crypto-factors}{Strata}}, \textbf{\href{https://github.com/GrigoriyKruchinin/aegis-liquidation-bot}{Aegis}}, \textbf{\href{https://github.com/GrigoriyKruchinin/reputa}{Reputa}} --- факторный анализ крипто-фьючерсов, аналитика ликвидаций в EVM L2, AI-сервис управления отзывами.
+\end{bullets}
+
+\section{Обучение и образование}
+\begin{bullets}
+  \item \textbf{Claude Code 101} --- Anthropic; \textbf{SQL для анализа данных} --- 9 курсов (PostgreSQL, оконные функции, EDA, статистика); конференция Яндекса \textbf{«Back to back»}, Армения, 2026.
+  \item \textbf{Хекслет}, Python-разработчик, 2021--2022 \quad \textbullet{} \quad \textbf{ННГАСУ}, бакалавр, строительство, 2011--2015
+  \item \textbf{Языки:} русский --- родной; English --- limited working proficiency; español --- базовый.
+\end{bullets}
+
+\end{document}

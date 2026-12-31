@@ -3,288 +3,154 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title data-i18n="page_title">Григорий Кручинин — Python Developer</title>
-  <link rel="stylesheet" href="style.css" />
+  <title>Григорий Кручинин — Senior Python Engineer · Tech Lead · AI</title>
+  <meta name="description" content="Senior Python-инженер и техлид: backend, high-load сбор данных и ETL, агентная разработка с Claude Code. Удалённо, по всему миру." />
+  <meta name="author" content="Grigorii Kruchinin" />
+  <meta name="theme-color" content="#0d0d0f" />
+
+  <!-- Link previews (Telegram, LinkedIn, Slack) -->
+  <link rel="canonical" href="https://grigoriykruchinin.github.io/personal-site/" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://grigoriykruchinin.github.io/personal-site/" />
+  <meta property="og:title" content="Grigorii Kruchinin — Senior Python Engineer · Tech Lead · AI" />
+  <meta property="og:description" content="Backend, high-volume data collection & ETL, agentic development with Claude Code. Remote, worldwide." />
+  <meta property="og:image" content="https://grigoriykruchinin.github.io/personal-site/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Grigorii Kruchinin",
+    "alternateName": "Григорий Кручинин",
+    "jobTitle": "Senior Python Engineer",
+    "url": "https://grigoriykruchinin.github.io/personal-site/",
+    "email": "mailto:gkruchinin75@gmail.com",
+    "sameAs": [
+      "https://github.com/GrigoriyKruchinin",
+      "https://www.linkedin.com/in/grigoriy-kruchinin/",
+      "https://t.me/kga_93"
+    ],
+    "knowsAbout": ["Python", "FastAPI", "Django", "PostgreSQL", "ETL", "Web crawling", "Claude Code", "Agentic development", "LLM"]
+  }
+  </script>
+
+  <!-- Apply saved/system theme before first paint (no dark flash) -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        }
+        document.documentElement.setAttribute("data-theme", t);
+        var l = localStorage.getItem("lang");
+        if (l !== "en" && l !== "ru") {
+          l = /^(ru|uk|be|kk)\b/i.test(navigator.language || "") ? "ru" : "en";
+        }
+        document.documentElement.setAttribute("lang", l);
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+
   <link rel="icon" href="favicon.ico" />
+  <link rel="preload" as="image" href="avatar.webp" type="image/webp" />
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body data-theme="dark">
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- fixed separate capsules: theme + language -->
   <div class="control-panel">
-    <!-- theme capsule -->
-    <div class="capsule theme-capsule">
-      <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">🌙</button>
-    </div>
+    <button id="themeToggle" class="ctrl-btn theme-btn" type="button" aria-label="Toggle theme">
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><g stroke-linecap="round"><line x1="12" y1="1.5" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22.5"/><line x1="1.5" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22.5" y2="12"/><line x1="4.6" y1="4.6" x2="6.4" y2="6.4"/><line x1="17.6" y1="17.6" x2="19.4" y2="19.4"/><line x1="4.6" y1="19.4" x2="6.4" y2="17.6"/><line x1="17.6" y1="6.4" x2="19.4" y2="4.6"/></g></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+    </button>
 
-    <!-- language capsule -->
-    <div id="langCapsule" class="capsule lang-capsule" role="group" aria-label="Language switch">
-      <div id="langToggle" class="lang-toggle" tabindex="0" aria-pressed="false">
-        <div class="lang-slider"></div>
-        <span class="lang-opt" data-lang="ru">RU</span>
-        <span class="lang-opt" data-lang="en">EN</span>
-      </div>
-    </div>
+    <button id="langToggle" class="ctrl-btn lang-toggle" type="button" aria-label="Switch language">
+      <span class="lang-slider" aria-hidden="true"></span>
+      <span class="lang-opt" data-lang="ru">RU</span>
+      <span class="lang-opt" data-lang="en">EN</span>
+    </button>
   </div>
 
   <header class="hero">
-    <div class="avatar-wrap">
-      <img src="AVATAR.jpg" alt="Avatar" class="avatar-img" />
-    </div>
+    <picture class="avatar-wrap">
+      <source srcset="avatar.webp" type="image/webp" />
+      <img src="avatar.jpg" alt="Григорий Кручинин" class="avatar-img" width="160" height="160" />
+    </picture>
 
-    <h1 class="hero-name" data-i18n="name">Григорий Кручинин</h1>
-    <p class="hero-role" data-i18n="role">Lead / Python Developer</p>
+    <h1 class="hero-name" data-k="name">Григорий Кручинин</h1>
+    <p class="hero-role" data-k="role">Senior Python Engineer · Tech Lead · AI & Agentic Development</p>
+    <p class="hero-location" data-k="location">Remote · по всему миру</p>
 
-    <a id="downloadResume" class="btn resume-btn" href="resumes.zip" download data-i18n="download_resume">📄 Скачать резюме</a>
+    <a id="downloadResume" class="btn resume-btn" href="cv/Grigorii_Kruchinin_CV_RU.pdf" download>
+      <span data-k="ui.download">Скачать резюме (PDF)</span>
+    </a>
 
-    <div class="contacts-container">
-      <div class="contacts">
-        <a href="https://t.me/kga_93" target="_blank" class="contact-icon" title="Telegram">
-          <img src="icons/telegram.svg" alt="Telegram">
-        </a>
-        <a href="mailto:gkruchinin75@gmail.com" class="contact-icon" title="Email">
-          <img src="icons/email.svg" alt="Email">
-        </a>
-        <a href="https://github.com/GrigoriyKruchinin" target="_blank" class="contact-icon" title="GitHub">
-          <img src="icons/github.svg" alt="GitHub">
-        </a>
-        <a href="https://linkedin.com/in/grigoriy-kruchinin" target="_blank" class="contact-icon" title="LinkedIn">
-          <img src="icons/linkedin.svg" alt="LinkedIn">
-        </a>
-      </div>
-    </div>
+    <nav class="contacts" aria-label="Contacts">
+      <a href="https://t.me/kga_93" target="_blank" rel="noopener" class="contact-icon" aria-label="Telegram">
+        <img src="icons/telegram.svg" alt="" width="26" height="26">
+      </a>
+      <a href="mailto:gkruchinin75@gmail.com" class="contact-icon" aria-label="Email">
+        <img src="icons/email.svg" alt="" width="26" height="26">
+      </a>
+      <a href="https://github.com/GrigoriyKruchinin" target="_blank" rel="noopener" class="contact-icon" aria-label="GitHub">
+        <img src="icons/github.svg" alt="" width="26" height="26">
+      </a>
+      <a href="https://www.linkedin.com/in/grigoriy-kruchinin/" target="_blank" rel="noopener" class="contact-icon" aria-label="LinkedIn">
+        <img src="icons/linkedin.svg" alt="" width="26" height="26">
+      </a>
+    </nav>
   </header>
 
-  <main class="container">
-
-    <!-- about -->
-    <section class="card" id="aboutCard">
-      <h2 data-i18n="about_title">Обо мне</h2>
-      <p data-i18n="about_text">
-        Опытный Python-разработчик и тимлид, специализируюсь на проектировании архитектуры, интеграциях, автоматизации и оптимизации процессов. Люблю чистый код, асинхронные решения и масштабируемые системы.
-      </p>
+  <main id="main" class="container">
+    <section class="card" id="about">
+      <h2 data-k="sections.about">Обо мне</h2>
+      <div id="aboutBody"></div>
     </section>
 
-    <!-- skills -->
-    <section class="card" id="skillsCard">
-      <h2 data-i18n="skills_title">Навыки</h2>
-
-      <div class="skill-grid">
-        <div class="skill-block reveal">
-          <div class="skill-badge" data-i18n="skills_backend">Backend & Data</div>
-          <ul>
-            <li>Python, FastAPI, Django, DRF, Flask</li>
-            <li>REST, OOP, ORM</li>
-            <li>SQLAlchemy, PostgreSQL, MySQl, Alembic</li>
-          </ul>
-        </div>
-
-        <div class="skill-block reveal">
-          <div class="skill-badge" data-i18n="skills_devops">DevOps & Cloud</div>
-          <ul>
-            <li>Docker, Docker Compose, Docker Swarm, Kubernetes (k8s)</li>
-            <li>GitHub Actions</li>
-            <li>AWS, Azure, S3</li>
-          </ul>
-        </div>
-
-        <div class="skill-block reveal">
-          <div class="skill-badge" data-i18n="skills_brokers">Brokers & Queue</div>
-          <ul>
-            <li>Redis, RabbitMQ, Kafka</li>
-            <li>Celery</li>
-          </ul>
-        </div>
-
-        <div class="skill-block reveal">
-          <div class="skill-badge" data-i18n="skills_scraping">Integrations</div>
-          <ul>
-            <li>Stripe, SumSub, Lob, OAuth providers</li>
-            <li>Telegram bots (aiogram), WhatsApp, Email</li>
-            <li>OpenAI, Gemeni, YandexGPT</li>
-          </ul>
-        </div>
-
-        <div class="skill-block reveal">
-          <div class="skill-badge" data-i18n="skills_testing">Testing & Automation</div>
-          <ul>
-            <li>Pytest, unit/integration tests</li>
-            <li>Playwright, Selenium, BeautifulSoup, requests</li>
-          </ul>
-        </div>
-
-        <div class="skill-block reveal">
-          <div class="skill-badge" data-i18n="skills_tools">Tools & Code style</div>
-          <ul>
-            <li>Git, GitHub, Notion, Jira, Trello, Figma</li>
-            <li>Ruff, black, isort, flake8</li>
-          </ul>
-        </div>
-      </div>
+    <section class="card" id="skills">
+      <h2 data-k="sections.skills">Навыки</h2>
+      <div class="skill-grid" id="skillsBody"></div>
     </section>
 
-    <!-- experience -->
-    <section class="card" id="expCard">
-      <h2 data-i18n="experience_title">Опыт работы</h2>
-
-      <!-- LLCBOOSTER -->
-      <article class="job-card reveal" data-key="llc">
-        <div class="job-header">
-          <h3 class="job-company" data-i18n="llc_name">LLCBOOSTER GROUP</h3>
-          <p class="job-years">2024 — н.в.</p>
-          <p class="job-role" data-i18n="llc_role">Python Developer</p>
-          <p class="job-sub" data-i18n="llc_sub">Автоматизация регистрации бизнеса в США и поддержка операций</p>
-        </div>
-
-        <div class="job-divider"></div>
-
-        <div class="achievements">
-          <div class="achievement-card">
-            <h4 class="task-title" data-i18n="llc_t1_title">Helpdesk</h4>
-            <p class="task-action" data-i18n="llc_t1_action">Разработал сервис для обработки сообщений из Email, WhatsApp и Telegram с автоматическим переводом и ответами в исходный канал.</p>
-            <div class="task-result" data-i18n="llc_t1_result">Скорость обработки выросла на 60%, время ответа снизилось в 2.5 раза.</div>
-          </div>
-
-          <div class="achievement-card">
-            <h4 class="task-title" data-i18n="llc_t2_title">Обход капч</h4>
-            <p class="task-action" data-i18n="llc_t2_action">Интегрировал обход hCaptcha, gCaptcha и Cloudflare в парсинговые модули.</p>
-            <div class="task-result" data-i18n="llc_t2_result">Повысил стабильность парсинга и снизил число сбоев.</div>
-          </div>
-
-          <div class="achievement-card">
-            <h4 class="task-title" data-i18n="llc_t3_title">PDF-формы</h4>
-            <p class="task-action" data-i18n="llc_t3_action">Создал модуль автозаполнения PDF-форм для разных форматов документов.</p>
-            <div class="task-result" data-i18n="llc_t3_result">Сократил время заполнения форм и снизил ошибки пользователей.</div>
-          </div>
-
-          <div class="achievement-card">
-            <h4 class="task-title" data-i18n="llc_t4_title">Telegram интеграция</h4>
-            <p class="task-action" data-i18n="llc_t4_action">Интегрировал Telegram-бота для уведомлений и логирования ошибок.</p>
-            <div class="task-result" data-i18n="llc_t4_result">Повысил прозрачность процессов и скорость реакции на инциденты.</div>
-          </div>
-        </div>
-      </article>
-
-      <!-- OnlyFace -->
-      <article class="job-card reveal" data-key="onlyface">
-        <div class="job-header">
-          <h3 class="job-company" data-i18n="only_name">FaceSwapModel: OnlyFace</h3>
-          <p class="job-years">2022 — 2024</p>
-          <p class="job-role" data-i18n="only_role">Team Lead / Python Developer</p>
-          <p class="job-sub" data-i18n="only_sub">Социальная платформа с заменой лиц в реальном времени</p>
-        </div>
-
-        <div class="job-divider"></div>
-
-        <div class="achievements">
-          <div class="achievement-card">
-            <h4 class="task-title" data-i18n="only_t1_title">Платежи</h4>
-            <p class="task-action" data-i18n="only_t1_action">Подключил и настроил Stripe для монетизации продукта.</p>
-            <div class="task-result" data-i18n="only_t1_result">Обеспечил стабильный поток дохода.</div>
-          </div>
-
-          <div class="achievement-card">
-            <h4 class="task-title" data-i18n="only_t2_title">KYC</h4>
-            <p class="task-action" data-i18n="only_t2_action">Интегрировал верификацию через SumSub для защиты от мошенничества.</p>
-            <div class="task-result" data-i18n="only_t2_result">Снизил риск мошенничества и повысил доверие.</div>
-          </div>
-
-          <div class="achievement-card">
-            <h4 class="task-title" data-i18n="only_t3_title">Соц. аутентификация</h4>
-            <p class="task-action" data-i18n="only_t3_action">Реализовал вход через Google, Twitter и Telegram.</p>
-            <div class="task-result" data-i18n="only_t3_result">Упростил регистрацию и увеличил число новых пользователей.</div>
-          </div>
-        </div>
-      </article>
-
-      <!-- Vanger -->
-      <article class="job-card reveal" data-key="vanger">
-        <div class="job-header">
-          <h3 class="job-company" data-i18n="vanger_name">Вангер.рф</h3>
-          <p class="job-years">2021 — 2022</p>
-          <p class="job-role" data-i18n="vanger_role">Python Developer</p>
-          <p class="job-sub" data-i18n="vanger_sub">Разработка сайтов и приложений</p>
-        </div>
-
-        <div class="job-divider"></div>
-
-        <div class="achievements">
-          <div class="achievement-card">
-            <h4 class="task-title" data-i18n="v_t1_title">Telegram-бот с AI</h4>
-            <p class="task-action" data-i18n="v_t1_action">Разработал Telegram-бота, использующего YandexGPT и данные с сайта заказчика для ответов на запросы пользователей.</p>
-            <div class="task-result" data-i18n="v_t1_result">Улучшил пользовательский опыт и повысил конверсию.</div>
-          </div>
-
-          <div class="achievement-card">
-            <h4 class="task-title" data-i18n="v_t2_title">Крипто-кошелёк</h4>
-            <p class="task-action" data-i18n="v_t2_action">Реализовал систему кошелька и транзакций для игровой платформы.</p>
-            <div class="task-result" data-i18n="v_t2_result">Обеспечил безопасное хранение и переводы.</div>
-          </div>
-
-          <div class="achievement-card">
-            <h4 class="task-title" data-i18n="v_t3_title">Автоматизация бронирования</h4>
-            <p class="task-action" data-i18n="v_t3_action">Разработал приложение для автоматического бронирования звонков с инвесторами через Calendly и Google Calendar.</p>
-            <div class="task-result" data-i18n="v_t3_result">Сократил время на организацию встреч и устранил коллизии в расписании.</div>
-          </div>
-        </div>
-      </article>
+    <section class="card" id="experience">
+      <h2 data-k="sections.experience">Опыт работы</h2>
+      <div id="expBody"></div>
     </section>
 
-    <!-- education -->
-    <section class="card" id="educationCard">
-      <h2 data-i18n="education_title">Образование</h2>
-
-      <div class="job-card">
-        <div class="job-header">
-          <h3 class="job-company">Онлайн школа программирования "Хекслет"</h3>
-          <p class="job-years">2021 – 2022</p>
-          <p class="job-role" data-i18n="education_python_dev">Python разработчик</p>
-        </div>
-      </div>
-
-      <div class="job-card">
-        <div class="job-header">
-          <h3 class="job-company">Нижегородский государственный архитектурно-строительный университет</h3>
-          <p class="job-years">2011 – 2015</p>
-          <p class="job-role" data-i18n="education_bachelor">Бакалавр строительства</p>
-        </div>
-      </div>
+    <section class="card" id="projects">
+      <h2 data-k="sections.projects">Пет-проекты</h2>
+      <div class="project-grid" id="projectsBody"></div>
     </section>
 
-    <!-- courses -->
-    <section class="card" id="coursesCard">
-      <h2 data-i18n="courses_title">Образовательные курсы</h2>
-
-      <div class="skill-grid">
-        <div class="skill-block">
-          <div class="skill-badge">Yandex Education</div>
-          <ul>
-            <li>Основы алгоритмов</li>
-          </ul>
-        </div>
-
-        <div class="skill-block">
-          <div class="skill-badge">Stepik</div>
-          <ul>
-            <li>Быстрый старт в FastAPI</li>
-          </ul>
-        </div>
-
-        <div class="skill-block">
-          <div class="skill-badge">Skillbox</div>
-          <ul>
-            <li>Управление проектами Agile</li>
-          </ul>
-        </div>
-
-      </div>
+    <section class="card" id="learning">
+      <h2 data-k="sections.learning">Обучение и развитие</h2>
+      <ul class="plain-list" id="learningBody"></ul>
     </section>
 
+    <section class="card" id="education">
+      <h2 data-k="sections.education">Образование</h2>
+      <ul class="plain-list" id="educationBody"></ul>
+    </section>
+
+    <section class="card" id="languages">
+      <h2 data-k="sections.languages">Языки</h2>
+      <ul class="plain-list lang-list" id="languagesBody"></ul>
+    </section>
+
+    <noscript>
+      <p class="card">Полное резюме: <a href="cv/Grigorii_Kruchinin_CV_RU.pdf">PDF (RU)</a> · <a href="cv/Grigorii_Kruchinin_CV_EN.pdf">PDF (EN)</a></p>
+    </noscript>
   </main>
 
   <footer>
-    <p>© <span id="year"></span> <span data-i18n="footer_name">Григорий Кручинин</span></p>
+    <p>© <span id="year"></span> <span data-k="footer">Григорий Кручинин</span></p>
   </footer>
 
+  <script src="content.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

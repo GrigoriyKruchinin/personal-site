@@ -1,0 +1,81 @@
+\documentclass[a4paper,10pt]{article}
+\input{preamble}
+\usepackage[russian,english]{babel}
+\hypersetup{pdftitle={Grigorii Kruchinin — Senior Python Engineer},pdfauthor={Grigorii Kruchinin}}
+
+\begin{document}
+
+\begin{center}
+  {\Huge\scshape Grigorii Kruchinin}\\[3pt]
+  {\large Senior Python Engineer \textbullet{} Tech Lead \textbullet{} AI \& Agentic Development}\\[2pt]
+  \small Remote, worldwide\\[3pt]
+  \footnotesize \faTelegram\ \href{https://t.me/kga_93}{@kga\_93} \quad
+  \faEnvelope\ \href{mailto:gkruchinin75@gmail.com}{gkruchinin75@gmail.com} \quad
+  \faLinkedin\ \href{https://www.linkedin.com/in/grigoriy-kruchinin/}{linkedin.com/in/grigoriy-kruchinin} \quad
+  \faGithub\ \href{https://github.com/GrigoriyKruchinin}{github.com/GrigoriyKruchinin} \quad
+  \faGlobe\ \href{https://grigoriykruchinin.github.io/personal-site/}{website}
+\end{center}
+\vspace{-8pt}
+
+\section{Summary}
+\small
+Senior Python engineer and tech lead with 5 years of commercial experience. I design and ship backend services, integrations and data collection systems; today I solely own a platform that collects 20M+ rows a day from 200+ websites. I build with AI every day: agentic development in Claude Code, running an agent farm, MCP and automation of routine work. I keep learning through courses, conferences and my own products, one of which earns revenue.
+\normalsize
+
+\section{Skills}
+\small
+\begin{tabularx}{\textwidth}{@{}l@{\hspace{8pt}}X@{}}
+\textbf{Backend} & Python (asyncio), FastAPI, Django / DRF, SQLAlchemy, Alembic, REST APIs, JWT, OAuth 2.0 \\
+\textbf{Data \& ETL} & PostgreSQL, SQL (window functions), Redis, ETL pipelines, crawling (Playwright, Selenium), rate limiting and anti-bot handling, Power BI \\
+\textbf{AI \& Agents} & Claude Code, multi-agent workflows, MCP, plugins; LLM APIs: Claude, OpenAI, Gemini, YandexGPT; RAG, prompt engineering \\
+\textbf{Infrastructure} & Docker, Docker Compose, Kubernetes, GitHub Actions (CI/CD), AWS (S3), Azure \\
+\textbf{Async \& Quality} & Celery, RabbitMQ, Kafka; pytest, mypy (strict), Ruff, code review \\
+\end{tabularx}
+\normalsize
+
+\section{Experience}
+
+\job{\href{https://bgaming.com}{BGaming}}{Oct 2025 -- Present}{Python Engineer, Data \& Analytics \textbullet{} Remote}{iGaming content provider, analytics department of 18}
+\begin{bullets}
+  \item Designed and solely own a data collection platform covering \textbf{200+} partner websites: \textbf{20M+ rows a day}, the full ETL cycle from crawling to Power BI datasets.
+  \item Automated compliance checks of promotional agreements with partners: the business sees in reports whether a partner keeps its placement terms, with no manual checks.
+  \item Made crawling reliable at scale: rate-limit management, anti-bot and captcha handling, failure monitoring.
+  \item Own the project end to end: gather requirements and agree the data model with the manager, team lead, BI analyst and data engineer.
+\end{bullets}
+\stack{Python \textbullet{} SQL \textbullet{} ETL \textbullet{} Power BI}
+
+\job{LLCBOOSTER GROUP}{Nov 2024 -- Oct 2025}{Python Developer \textbullet{} Remote}{US company formation and business support}
+\begin{bullets}
+  \item Built an omnichannel helpdesk: Email, WhatsApp and Telegram in one queue, with automatic translation and replies in the original channel. Processing speed \textbf{+60\%}, response time \textbf{down 2.5x}.
+  \item Made data collection modules more stable: resilience to anti-bot protection (hCaptcha, reCAPTCHA, Cloudflare), fewer failures.
+  \item Developed a PDF form auto-fill module for multiple formats; set up Telegram error alerts for faster incident response.
+\end{bullets}
+
+\job{OnlyFace}{Nov 2022 -- Oct 2024}{Python Tech Lead \textbullet{} Remote}{Real-time face-swap social platform}
+\begin{bullets}
+  \item As tech lead, owned the product backend and its key integrations.
+  \item Launched monetization on Stripe (subscriptions and one-time payments) and KYC verification with SumSub.
+  \item Implemented sign-in with Google, X (Twitter) and Telegram: simpler onboarding, more new users.
+\end{bullets}
+
+\job{Vanger}{Nov 2021 -- Nov 2022}{Python Developer \textbullet{} Remote}{Web and app development studio}
+\begin{bullets}
+  \item LLM assistant on Telegram with YandexGPT that answers from the client's website data (RAG approach).
+  \item Multi-network crypto wallet and transaction system for a gaming platform; automated investor call booking via Calendly and the Google Calendar API.
+\end{bullets}
+
+\section{Side Projects}
+\begin{bullets}
+  \item \textbf{Relocant Hub} --- a service for people relocating abroad that I run as a small revenue-generating business. Python, PostgreSQL, Redis, Docker.
+  \item \textbf{\href{https://github.com/GrigoriyKruchinin/NexusSpreadBot}{Nexus Spread Scanner}} --- async spread scanner across crypto exchanges: net spread after fees, slippage and transfer cost, Telegram alerts.
+  \item \textbf{\href{https://github.com/GrigoriyKruchinin/strata-crypto-factors}{Strata}}, \textbf{\href{https://github.com/GrigoriyKruchinin/aegis-liquidation-bot}{Aegis}}, \textbf{\href{https://github.com/GrigoriyKruchinin/reputa}{Reputa}} --- factor research for crypto futures, liquidation analytics on EVM L2, AI review management service.
+\end{bullets}
+
+\section{Learning \& Education}
+\begin{bullets}
+  \item \textbf{Claude Code 101} --- Anthropic; \textbf{SQL for Data Analysis} --- 9 courses (PostgreSQL, window functions, EDA, statistics); Yandex \textbf{“Back to back”} conference, Armenia, 2026.
+  \item \textbf{Hexlet}, Python Developer, 2021--2022 \quad \textbullet{} \quad \textbf{NNGASU}, Bachelor of Civil Engineering, 2011--2015
+  \item \textbf{Languages:} Russian --- native; English --- limited working proficiency; Spanish --- elementary.
+\end{bullets}
+
+\end{document}
