@@ -3,7 +3,6 @@
 
   const C = window.CONTENT;
   const root = document.documentElement;
-  const PDF = { ru: "cv/Grigorii_Kruchinin_CV_RU.pdf", en: "cv/Grigorii_Kruchinin_CV_EN.pdf" };
 
   const get = (obj, path) => path.split(".").reduce((o, k) => (o == null ? o : o[k]), obj);
 
@@ -75,7 +74,7 @@
               el("h3", { class: "job-company" }, [company]),
               el("span", { class: "job-years", text: formatPeriod(job.period, lang, t.ui.present) }),
             ]),
-            el("p", { class: "job-role", text: `${job.role} · ${job.place}` }),
+            el("p", { class: "job-role", text: job.role }),
             el("p", { class: "job-sub", text: job.summary }),
           ]),
           el("ul", { class: "job-bullets" }, job.bullets.map((b) => el("li", { text: b }))),
@@ -90,11 +89,10 @@
         const url = safeUrl(p.url);
         return el("article", { class: "project-card" }, [
           el("h3", { class: "project-name", text: p.name }),
-          el("p", { class: "project-tag", text: p.tag }),
           el("p", { class: "project-text", text: p.text }),
           url
             ? el("a", { class: "project-link", href: url, target: "_blank", rel: "noopener", text: `${t.ui.source} →` })
-            : el("span", { class: "project-link muted", text: t.ui.private }),
+            : null,
         ]);
       })
     );
@@ -110,8 +108,6 @@
     document.getElementById("languagesBody").replaceChildren(...t.languages.map((x) => line(x.title, x.level)));
 
     // Controls
-    const dl = document.getElementById("downloadResume");
-    dl.setAttribute("href", PDF[lang]);
     const langBtn = document.getElementById("langToggle");
     langBtn.setAttribute("aria-label", t.ui.langSwitch);
     langBtn.dataset.lang = lang;

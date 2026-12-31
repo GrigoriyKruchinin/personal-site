@@ -124,9 +124,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .hero-role { font-size: 1.05rem; margin: 0; font-weight: 500; }
 .hero-location { margin: 6px 0 0; color: var(--muted); font-size: 0.95rem; }
 
+.downloads { display: flex; justify-content: center; align-items: center; gap: 10px; flex-wrap: wrap; margin: 18px 0 16px; }
+.downloads-label { color: var(--muted); font-size: 0.95rem; }
 .btn {
   display: inline-flex; align-items: center; gap: 8px;
-  margin: 18px 0 16px;
   padding: 10px 18px;
   border-radius: 10px;
   color: #fff;
@@ -190,8 +191,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 /* Projects */
 .project-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
 .project-card { background: var(--surface-2); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; }
-.project-name { margin: 0; font-size: 1.05rem; }
-.project-tag { margin: 2px 0 8px; color: var(--chip-text); font-size: 0.82rem; font-weight: 600; }
+.project-name { margin: 0 0 6px; font-size: 1.05rem; }
 .project-text { margin: 0 0 10px; font-size: 0.93rem; flex: 1; }
 .project-link { font-size: 0.9rem; font-weight: 600; text-decoration: none; }
 .project-link.muted { color: var(--muted); font-weight: 500; }
