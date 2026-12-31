@@ -38,8 +38,8 @@ window.CONTENT = {
       { title: "Data Engineering", items: ["PostgreSQL, Snowflake, Redis", "ETL, Airflow", "Краулинг: Playwright, Selenium"] },
       { title: "AI & Agentic Development", items: ["Claude Code", "Мультиагентные пайплайны", "MCP", "RAG, prompt engineering"] },
       { title: "Infrastructure", items: ["Docker, Kubernetes", "GitHub Actions (CI/CD)", "AWS, Azure", "Celery, RabbitMQ, Kafka"] },
+      { title: "Quality", items: ["pytest", "mypy", "Ruff", "Code review"] },
     ],
-    quality: { title: "Quality", items: "pytest · mypy · Ruff · code review" },
     experience: [
       {
         company: "BGaming",
@@ -108,8 +108,8 @@ window.CONTENT = {
     ],
     languages: [
       { title: "Русский", level: "родной" },
-      { title: "English", level: "Limited working proficiency" },
-      { title: "Español", level: "базовый" },
+      { title: "Английский", level: "ограниченный рабочий" },
+      { title: "Испанский", level: "базовый" },
     ],
     footer: "Григорий Кручинин",
   },
@@ -151,8 +151,8 @@ window.CONTENT = {
       { title: "Data Engineering", items: ["PostgreSQL, Snowflake, Redis", "ETL, Airflow", "Crawling: Playwright, Selenium"] },
       { title: "AI & Agentic Development", items: ["Claude Code", "Multi-agent workflows", "MCP", "RAG, prompt engineering"] },
       { title: "Infrastructure", items: ["Docker, Kubernetes", "GitHub Actions (CI/CD)", "AWS, Azure", "Celery, RabbitMQ, Kafka"] },
+      { title: "Quality", items: ["pytest", "mypy", "Ruff", "Code review"] },
     ],
-    quality: { title: "Quality", items: "pytest · mypy · Ruff · code review" },
     experience: [
       {
         company: "BGaming",
